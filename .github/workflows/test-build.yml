@@ -1,5 +1,7 @@
 name: ci-test
 
+permissions: {}
+
 on:
   pull_request:
 

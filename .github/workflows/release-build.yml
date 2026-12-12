@@ -1,5 +1,7 @@
 name: ci-release
 
+permissions: {}
+
 on:
   release:
     types: [published]
